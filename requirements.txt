@@ -1,0 +1,9 @@
+mlx==0.32.2; sys_platform == "darwin"
+mlx-lm==0.31.3; sys_platform == "darwin"
+datasets==4.3.0
+openai==3.58.0
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.6
+matplotlib==3.10.9
+statsmodels==0.15.0

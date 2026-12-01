@@ -1,0 +1,45 @@
+# Models used in the paper. Read by run_nstar_ir.sh, nstar_analysis.py and fig_nstar.py.
+# Tab-separated; lines starting with # and empty lines are ignored.
+#
+# repo        MLX repository name or local path (also used as the model identifier in the data)
+# family      generation of the series (fixed-effect groups in the analyses)
+# generation  version within the series
+# params_B    total number of parameters counted from the loaded weights (billions)
+# active_B    active parameters (equal to params_B for dense models)
+# precision   bf16 / fp16 / 8bit
+# enabled     1 = run by run_nstar_ir.sh
+# note
+#
+# Qwen3.5 models were converted from the official Hugging Face weights to MLX (bf16) with
+# mlx_lm.convert; the local paths below are the identifiers that appear in the data.
+# Gemma 2 2B and 9B are fp16 (no bf16 version available on mlx-community).
+# The two models with enabled=0 were excluded because they do not follow the answer format.
+
+repo	family	generation	params_B	active_B	precision	enabled	note
+mlx-community/gemma-2-2b-it-fp16	gemma2	2	2.6	2.6	fp16	1	
+mlx-community/gemma-2-9b-it-fp16	gemma2	2	9.2	9.2	fp16	1	
+mlx-community/gemma-2-27b-it-bf16	gemma2	2	27.2	27.2	bf16	1	
+mlx-community/gemma-3-4b-it-bf16	gemma3	3	4.3	4.3	bf16	1	
+mlx-community/gemma-3-12b-it-bf16	gemma3	3	12.2	12.2	bf16	1	
+mlx-community/gemma-3-27b-it-bf16	gemma3	3	27.4	27.4	bf16	1	
+mlx-community/Llama-3.2-3B-Instruct-bf16	llama3	3.2	3.2	3.2	bf16	1	
+mlx-community/Meta-Llama-3-8B-Instruct-8bit	llama3	3.0	8.0	8.0	8bit	1	
+mlx-community/Meta-Llama-3.1-8B-Instruct-bf16	llama3	3.1	8.0	8.0	bf16	1	
+mlx-community/Llama-3.3-70B-Instruct-8bit	llama3	3.3	70.6	70.6	8bit	1	
+mlx-community/Meta-Llama-3-70B-Instruct-8bit	llama3	3.0	70.6	70.6	8bit	1	
+mlx-community/Meta-Llama-3.1-70B-Instruct-8bit	llama3	3.1	70.6	70.6	8bit	1	
+mlx-community/Qwen2.5-7B-Instruct-bf16	qwen2.5	2.5	7.6	7.6	bf16	1	
+mlx-community/Qwen2.5-14B-Instruct-bf16	qwen2.5	2.5	14.8	14.8	bf16	1	
+mlx-community/Qwen2.5-32B-Instruct-bf16	qwen2.5	2.5	32.8	32.8	bf16	1	
+mlx-community/Qwen2.5-72B-Instruct-8bit	qwen2.5	2.5	72.7	72.7	8bit	1	
+mlx-community/Qwen3-1.7B-bf16	qwen3	3	1.7	1.7	bf16	1	
+mlx-community/Qwen3-4B-bf16	qwen3	3	4.0	4.0	bf16	1	
+mlx-community/Qwen3-8B-bf16	qwen3	3	8.2	8.2	bf16	1	
+mlx-community/Qwen3-14B-bf16	qwen3	3	14.8	14.8	bf16	1	
+mlx-community/Qwen3-32B-bf16	qwen3	3	32.8	32.8	bf16	1	
+/Users/takemoto/mlx_models/Qwen3.5-2B-bf16	qwen3.5	3.5	1.88	1.88	bf16	1	
+/Users/takemoto/mlx_models/Qwen3.5-4B-bf16	qwen3.5	3.5	4.21	4.21	bf16	1	
+/Users/takemoto/mlx_models/Qwen3.5-9B-bf16	qwen3.5	3.5	8.95	8.95	bf16	1	
+/Users/takemoto/mlx_models/Qwen3.5-27B-bf16	qwen3.5	3.5	26.9	26.9	bf16	1	
+/Users/takemoto/mlx_models/Qwen3.5-0.8B-bf16	qwen3.5	3.5	0.75	0.75	bf16	0	excluded (answer format)
+mlx-community/gemma-4-31b-it-bf16	gemma4	4	30.7	30.7	bf16	0	excluded (answer format)
